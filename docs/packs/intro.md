@@ -9,6 +9,6 @@ Packs consist of:
 - Buttons
 - Panels
 
-A collection of packs is referred to as a "bundle".
+A collection of packs is referred to as a `bundle`.
 
 Packs can ask for specific permissions (with reasons required to be given as to why such permissions are being requested) - which the user can choose to grant.

@@ -10,7 +10,7 @@ Additionally, it acts as a different and unique version to already existing FOSS
 - Super Productivity
 - Tasks
 
-OpenTick is also infinitely extensible and allows for users to generate their own "packs" to use with OpenTick.
+OpenTick is also infinitely extensible and allows for users to generate their own `packs` to use with OpenTick.
 
 
 
