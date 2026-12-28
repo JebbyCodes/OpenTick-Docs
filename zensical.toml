@@ -1,0 +1,15 @@
+
+[project]
+site_name = "OpenTick Documentation"
+site_url = "https://jebbycodes.github.io/OpenTick-Docs/"
+
+repo_url = "https://github.com/JebbyCodes/OpenTick-Docs"
+edit_uri = "edit/main/docs/"
+
+[project.theme]
+features = [
+    "navigation.instant",
+    "navigation.instant.progress",
+    "content.action.edit",
+    "content.action.view",
+]
