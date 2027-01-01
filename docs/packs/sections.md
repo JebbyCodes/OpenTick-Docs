@@ -1,0 +1,2 @@
+Sections act very similar to packs albeit with the functionality of being its own specific "module" to OpenTick, which can sit alongside the core features of OpenTick such as the calendar.
+They behave in the same way that the built in sections do.

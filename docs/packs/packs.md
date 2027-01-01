@@ -1,0 +1,1 @@
+Packs are unique pieces of JSON (with css, js and html embedded) which can perform any function to further improve the use of OpenTick.

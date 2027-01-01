@@ -1,0 +1,1 @@
+Fields are a type of pack that can edit the default task with additional, custom fields.
